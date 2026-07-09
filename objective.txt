@@ -1,0 +1,51 @@
+Project Objective (MVP)
+
+Build a Payment Proof of Concept (PoC) for a PhonePe Android POS.
+
+The objective is to validate the complete payment flow:
+
+React Web App
+        ↓
+Android WebView Wrapper (APK)
+        ↓
+JavaScript Bridge
+        ↓
+PhonePe Native POS SDK / EDC API
+        ↓
+PhonePe Payment Screen
+        ↓
+Payment Success / Failed Callback
+        ↓
+Android Bridge
+        ↓
+React Web App
+
+The application is not a full ERP yet. It should only prove that a React-based POS can run inside an Android WebView on a PhonePe POS, create an order, invoke the native PhonePe payment flow, receive the callback, and update the UI.
+
+MVP Features Only
+React + Vite frontend
+FastAPI backend
+Android WebView wrapper
+JavaScript bridge between React and Android
+Order creation
+PhonePe payment trigger (placeholder/SDK integration point)
+Payment callback handling
+Local database with only:
+Users
+Devices
+Orders
+Payments
+Out of Scope (Do NOT Build Yet)
+Inventory
+Reports
+Dashboard analytics
+Multi-outlet management
+Staff management
+Refunds
+Discounts
+Kitchen display
+Billing history
+Admin panel
+Primary Goal
+
+Prove that a React web application can be hosted inside an Android WebView on a PhonePe POS and communicate with the native PhonePe payment SDK through a JavaScript bridge to complete the payment lifecycle.
