@@ -1,12 +1,12 @@
-/* Custom Coke Dark-Mode Design Theme System */
+﻿/* Custom Your-ERP Dark-Mode Design Theme System */
 :root {
   --font-display: 'Outfit', sans-serif;
   --font-body: 'Inter', sans-serif;
 
   /* HSL Color System */
-  --coke-red: hsl(354, 90%, 46%);
-  --coke-red-hover: hsl(354, 90%, 55%);
-  --coke-red-glow: hsla(354, 90%, 46%, 0.35);
+  --Your-ERP-red: hsl(354, 90%, 46%);
+  --Your-ERP-red-hover: hsl(354, 90%, 55%);
+  --Your-ERP-red-glow: hsla(354, 90%, 46%, 0.35);
   
   --bg-deep: hsl(240, 10%, 4%);
   --bg-card: hsla(240, 6%, 10%, 0.7);
@@ -84,7 +84,7 @@ h1, h2, h3, h4 {
 }
 
 @keyframes pulseGlow {
-  0%, 100% { box-shadow: 0 0 15px var(--coke-red-glow); }
+  0%, 100% { box-shadow: 0 0 15px var(--Your-ERP-red-glow); }
   50% { box-shadow: 0 0 25px hsla(354, 90%, 46%, 0.6); }
 }
 
@@ -114,7 +114,7 @@ h1, h2, h3, h4 {
 .btn-primary {
   font-family: var(--font-display);
   font-weight: 600;
-  background: linear-gradient(135deg, var(--coke-red), hsl(340, 85%, 40%));
+  background: linear-gradient(135deg, var(--Your-ERP-red), hsl(340, 85%, 40%));
   color: #fff;
   border: none;
   padding: 16px 28px;
@@ -126,12 +126,12 @@ h1, h2, h3, h4 {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  box-shadow: 0 4px 15px var(--coke-red-glow);
+  box-shadow: 0 4px 15px var(--Your-ERP-red-glow);
 }
 
 .btn-primary:active {
   transform: scale(0.96);
-  background: var(--coke-red-hover);
+  background: var(--Your-ERP-red-hover);
 }
 
 .btn-primary:disabled {
@@ -154,6 +154,7 @@ h1, h2, h3, h4 {
 }
 
 .input-glass:focus {
-  border-color: var(--coke-red);
-  box-shadow: 0 0 0 3px var(--coke-red-glow);
+  border-color: var(--Your-ERP-red);
+  box-shadow: 0 0 0 3px var(--Your-ERP-red-glow);
 }
+

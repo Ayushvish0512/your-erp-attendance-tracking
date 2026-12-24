@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+﻿import React, { useEffect, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import Loader from '../components/Loader';
 import Button from '../components/Button';
@@ -117,7 +117,7 @@ const PaymentWaiting = () => {
         <div style={{
           fontSize: '14px',
           background: 'hsla(354, 90%, 46%, 0.1)',
-          color: 'var(--coke-red)',
+          color: 'var(--Your-ERP-red)',
           padding: '6px 12px',
           borderRadius: '20px',
           fontWeight: '700',
@@ -133,7 +133,7 @@ const PaymentWaiting = () => {
         <div>
           <h2 style={{ fontSize: '22px', fontWeight: '800', color: '#fff' }}>Processing Payment</h2>
           <p style={{ fontSize: '14px', color: 'var(--text-secondary)', marginTop: '8px' }}>
-            Amount: <strong style={{ color: '#fff' }}>₹{(amountPaise / 100).toFixed(2)}</strong>
+            Amount: <strong style={{ color: '#fff' }}>â‚¹{(amountPaise / 100).toFixed(2)}</strong>
           </p>
         </div>
 
@@ -152,7 +152,7 @@ const PaymentWaiting = () => {
           color: 'var(--text-secondary)',
           lineHeight: '1.4'
         }}>
-          ⚠️ <strong>Crucial:</strong> Keep the device terminal powered and do not disconnect from internet while payment is processing.
+          âš ï¸ <strong>Crucial:</strong> Keep the device terminal powered and do not disconnect from internet while payment is processing.
         </div>
 
         {isBrowserMode && (
@@ -191,3 +191,4 @@ const PaymentWaiting = () => {
 };
 
 export default PaymentWaiting;
+

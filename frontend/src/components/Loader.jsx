@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 
 const Loader = ({ size = 48, label = "Processing transaction..." }) => {
   return (
@@ -24,9 +24,9 @@ const Loader = ({ size = 48, label = "Processing transaction..." }) => {
           bottom: 0,
           borderRadius: '50%',
           border: '3px solid transparent',
-          borderTopColor: 'var(--coke-red)',
+          borderTopColor: 'var(--Your-ERP-red)',
           animation: 'spin 1s cubic-bezier(0.55, 0.055, 0.675, 0.19) infinite',
-          boxShadow: '0 0 15px var(--coke-red-glow)'
+          boxShadow: '0 0 15px var(--Your-ERP-red-glow)'
         }} />
         {/* Inner reverse spin ring */}
         <div style={{
@@ -57,3 +57,4 @@ const Loader = ({ size = 48, label = "Processing transaction..." }) => {
 };
 
 export default Loader;
+

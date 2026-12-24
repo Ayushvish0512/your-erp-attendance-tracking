@@ -1,4 +1,4 @@
-package com.coke.softpos.printer
+﻿package com.yourerp.softpos.printer
 
 import android.app.Activity
 import android.util.Log
@@ -30,3 +30,4 @@ class PrinterManager(private val activity: Activity) {
         }
     }
 }
+

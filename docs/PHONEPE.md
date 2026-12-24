@@ -1,4 +1,4 @@
-# PhonePe POS SDK Integration Guide
+﻿# PhonePe POS SDK Integration Guide
 
 This guide documents the real-world PhonePe SDK integration checklist for the SoftPOS application.
 
@@ -19,7 +19,7 @@ To transition from the PoC Mock Simulator in `PhonePeSDK.kt` to the real SDK:
        override fun onCreate() {
            super.onCreate()
            // Initialize with Merchant credentials
-           PhonePe.init(this, PhonePe.Stage.SANDBOX, "COKE_MERCHANT_POS")
+           PhonePe.init(this, PhonePe.Stage.SANDBOX, "YOUR_ERP_MERCHANT_POS")
        }
    }
    ```
@@ -53,3 +53,4 @@ When PhonePe backend triggers webhook callback to `/api/payment/callback`, verif
    SHA256(Base64(Body) + SALT_KEY) + "###" + SALT_INDEX
    ```
 3. Validate signature match prior to updating SQLite database.
+

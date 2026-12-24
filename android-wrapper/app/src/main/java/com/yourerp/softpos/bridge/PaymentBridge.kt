@@ -1,8 +1,8 @@
-package com.coke.softpos.bridge
+﻿package com.yourerp.softpos.bridge
 
 import android.app.Activity
 import android.widget.Toast
-import com.coke.softpos.payment.PhonePeSDK
+import com.yourerp.softpos.payment.PhonePeSDK
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -15,7 +15,7 @@ class PaymentBridge(
 
     fun initiatePayment(amountPaise: Long, orderId: String) {
         activity.runOnUiThread {
-            Toast.makeText(activity, "Initiating PhonePe Payment: ₹${amountPaise / 100.0}", Toast.LENGTH_SHORT).show()
+            Toast.makeText(activity, "Initiating PhonePe Payment: â‚¹${amountPaise / 100.0}", Toast.LENGTH_SHORT).show()
         }
 
         // Trigger PhonePe payment flow in the background
@@ -35,3 +35,4 @@ class PaymentBridge(
         }
     }
 }
+

@@ -1,11 +1,11 @@
-import api from './api';
+﻿import api from './api';
 
 export const loginOperator = async (username, password) => {
   try {
     const response = await api.post('/auth/login', { username, password });
     if (response.data && response.data.access_token) {
-      localStorage.setItem('coke_pos_token', response.data.access_token);
-      localStorage.setItem('coke_pos_user', JSON.stringify({
+      localStorage.setItem('Your-ERP_pos_token', response.data.access_token);
+      localStorage.setItem('Your-ERP_pos_user', JSON.stringify({
         username: response.data.username,
         role: response.data.role
       }));
@@ -18,15 +18,16 @@ export const loginOperator = async (username, password) => {
 };
 
 export const logoutOperator = () => {
-  localStorage.removeItem('coke_pos_token');
-  localStorage.removeItem('coke_pos_user');
+  localStorage.removeItem('Your-ERP_pos_token');
+  localStorage.removeItem('Your-ERP_pos_user');
 };
 
 export const getCurrentUser = () => {
-  const user = localStorage.getItem('coke_pos_user');
+  const user = localStorage.getItem('Your-ERP_pos_user');
   return user ? JSON.parse(user) : null;
 };
 
 export const isAuthenticated = () => {
-  return !!localStorage.getItem('coke_pos_token');
+  return !!localStorage.getItem('Your-ERP_pos_token');
 };
+

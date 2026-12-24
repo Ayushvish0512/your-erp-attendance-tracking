@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { loginOperator } from '../services/authService';
 import Button from '../components/Button';
@@ -7,8 +7,8 @@ import { LogIn, Key, User } from 'lucide-react';
 
 const Login = () => {
   const navigate = useNavigate();
-  const [username, setUsername] = useState('coke_op');
-  const [password, setPassword] = useState('coke123');
+  const [username, setUsername] = useState('your_erp_op');
+  const [password, setPassword] = useState('yourerp123');
   const [loading, setLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
 
@@ -42,7 +42,7 @@ const Login = () => {
         gap: '24px'
       }}>
         <div style={{ textAlign: 'center' }}>
-          <span style={{ fontSize: '40px' }}>🥤</span>
+          <span style={{ fontSize: '40px' }}>ðŸ¥¤</span>
           <h2 style={{ fontSize: '24px', color: '#fff', marginTop: '10px' }}>POS Sign In</h2>
           <p style={{ fontSize: '13px', color: 'var(--text-secondary)', marginTop: '4px' }}>
             Enter your credentials to access terminal
@@ -108,7 +108,7 @@ const Login = () => {
           color: 'var(--warning)',
           lineHeight: '1.4'
         }}>
-          💡 <strong>Seeding Mode:</strong> Submitting will auto-register user if not present. Try default username: <code>coke_op</code> with password: <code>coke123</code>.
+          ðŸ’¡ <strong>Seeding Mode:</strong> Submitting will auto-register user if not present. Try default username: <code>your_erp_op</code> with password: <code>yourerp123</code>.
         </div>
       </div>
 
@@ -122,3 +122,4 @@ const Login = () => {
 };
 
 export default Login;
+

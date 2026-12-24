@@ -1,4 +1,4 @@
-from sqlalchemy.orm import Session
+﻿from sqlalchemy.orm import Session
 from app.models.device import Device
 import json
 import uuid
@@ -16,7 +16,7 @@ def get_or_create_device(db: Session, serial: str, name: str):
             device_name=name,
             status="active",
             terminal_id="TERM_MOCK_101",
-            merchant_id="MERCH_MOCK_COKE",
+            merchant_id="MERCH_MOCK_YOUR_ERP",
             config_json=json.dumps({
                 "print_header": "Coca-Cola Refreshment",
                 "enable_nfc": True,
@@ -27,3 +27,4 @@ def get_or_create_device(db: Session, serial: str, name: str):
         db.commit()
         db.refresh(device)
     return device
+

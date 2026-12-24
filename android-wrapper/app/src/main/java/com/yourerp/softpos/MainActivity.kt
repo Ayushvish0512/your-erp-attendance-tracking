@@ -1,4 +1,4 @@
-package com.coke.softpos
+﻿package com.yourerp.softpos
 
 import android.annotation.SuppressLint
 import android.os.Build
@@ -7,10 +7,10 @@ import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.appcompat.app.AppCompatActivity
-import com.coke.softpos.bridge.WebBridge
-import com.coke.softpos.bridge.PaymentBridge
-import com.coke.softpos.bridge.CallbackBridge
-import com.coke.softpos.printer.PrinterManager
+import com.yourerp.softpos.bridge.WebBridge
+import com.yourerp.softpos.bridge.PaymentBridge
+import com.yourerp.softpos.bridge.CallbackBridge
+import com.yourerp.softpos.printer.PrinterManager
 
 class MainActivity : AppCompatActivity() {
 
@@ -74,3 +74,4 @@ class MainActivity : AppCompatActivity() {
         }
     }
 }
+

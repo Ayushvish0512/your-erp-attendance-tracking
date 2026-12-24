@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { HashRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Splash from './pages/Splash';
 import Login from './pages/Login';
@@ -9,7 +9,7 @@ import PaymentSuccess from './pages/PaymentSuccess';
 
 // Route Guard component
 const ProtectedRoute = ({ children }) => {
-  const token = localStorage.getItem('coke_pos_token');
+  const token = localStorage.getItem('Your-ERP_pos_token');
   if (!token) {
     return <Navigate to="/login" replace />;
   }
@@ -53,3 +53,4 @@ const App = () => {
 };
 
 export default App;
+

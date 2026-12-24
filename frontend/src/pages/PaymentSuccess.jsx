@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import Button from '../components/Button';
 import StatusPopup from '../components/StatusPopup';
@@ -22,15 +22,15 @@ const PaymentSuccess = () => {
     const receiptData = {
       orderId: orderId || 'ORD_UNKNOWN',
       txnId: phonepeTxId || 'TXN_UNKNOWN',
-      amount: `₹${((amountPaise || 0) / 100).toFixed(2)}`,
+      amount: `â‚¹${((amountPaise || 0) / 100).toFixed(2)}`,
       timestamp: new Date().toLocaleString(),
       merchantName: "Coca-Cola Refreshment Hub",
-      terminalId: localStorage.getItem('coke_device_serial') || 'SIM_POS_101',
+      terminalId: localStorage.getItem('Your-ERP_device_serial') || 'SIM_POS_101',
       items: [
-        { name: "Coca-Cola Original Can", qty: Math.round((amountPaise || 5000) / 5000), price: "₹42.37" }
+        { name: "Coca-Cola Original Can", qty: Math.round((amountPaise || 5000) / 5000), price: "â‚¹42.37" }
       ],
       gst: "18%",
-      footer: "Thank you for refreshing with Coke!"
+      footer: "Thank you for refreshing with Your-ERP!"
     };
 
     // Trigger WebView bridge printing
@@ -116,7 +116,7 @@ const PaymentSuccess = () => {
           <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '14px', alignItems: 'center' }}>
             <span style={{ color: '#fff', fontWeight: '600' }}>Amount Paid</span>
             <span style={{ color: 'var(--success)', fontWeight: '700', fontSize: '18px' }}>
-              ₹{((amountPaise || 0) / 100).toFixed(2)}
+              â‚¹{((amountPaise || 0) / 100).toFixed(2)}
             </span>
           </div>
         </div>
@@ -159,3 +159,4 @@ const PaymentSuccess = () => {
 };
 
 export default PaymentSuccess;
+

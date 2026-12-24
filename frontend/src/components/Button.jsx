@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 
 const Button = ({ 
   children, 
@@ -61,9 +61,9 @@ const Button = ({
       default:
         return {
           ...base,
-          background: 'linear-gradient(135deg, var(--coke-red), hsl(340, 85%, 40%))',
+          background: 'linear-gradient(135deg, var(--Your-ERP-red), hsl(340, 85%, 40%))',
           color: '#fff',
-          boxShadow: '0 4px 15px var(--coke-red-glow)'
+          boxShadow: '0 4px 15px var(--Your-ERP-red-glow)'
         };
     }
   };
@@ -81,7 +81,7 @@ const Button = ({
       }}
       onMouseLeave={(e) => {
         if (!disabled && variant === 'primary') {
-          e.currentTarget.style.boxShadow = '0 4px 15px var(--coke-red-glow)';
+          e.currentTarget.style.boxShadow = '0 4px 15px var(--Your-ERP-red-glow)';
         }
       }}
     >
@@ -91,3 +91,4 @@ const Button = ({
 };
 
 export default Button;
+

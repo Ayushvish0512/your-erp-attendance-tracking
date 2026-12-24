@@ -1,4 +1,4 @@
-import axios from 'axios';
+﻿import axios from 'axios';
 
 // Dynamically target the host IP so that physical POS terminals can connect 
 // directly to the backend running on the developer's workstation network.
@@ -20,7 +20,7 @@ const api = axios.create({
 // Request Interceptor: Attach authentication tokens
 api.interceptors.request.use(
   (config) => {
-    const token = localStorage.getItem('coke_pos_token');
+    const token = localStorage.getItem('Your-ERP_pos_token');
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
     }
@@ -30,3 +30,4 @@ api.interceptors.request.use(
 );
 
 export default api;
+

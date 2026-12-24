@@ -1,12 +1,12 @@
-import os
+﻿import os
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     DATABASE_URL: str = "sqlite:///./db.sqlite3"
-    JWT_SECRET: str = "supersecretcokebrandtokenkey"
+    JWT_SECRET: str = "supersecretyourerpbrandtokenkey"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
     
-    PHONEPE_MERCHANT_ID: str = "COKE_MERCHANT_POS"
+    PHONEPE_MERCHANT_ID: str = "YOUR_ERP_MERCHANT_POS"
     PHONEPE_TERMINAL_ID: str = "TERMINAL_01"
     PHONEPE_SALT_KEY: str = "099eb0cd-02cf-4e2a-8aca-3e6c6aff0399"
     PHONEPE_SALT_INDEX: str = "1"
@@ -20,3 +20,4 @@ class Settings(BaseSettings):
     )
 
 settings = Settings()
+

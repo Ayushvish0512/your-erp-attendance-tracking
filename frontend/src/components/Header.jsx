@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { logoutOperator, getCurrentUser } from '../services/authService';
 import { LogOut, Monitor, Wifi } from 'lucide-react';
@@ -6,7 +6,7 @@ import { LogOut, Monitor, Wifi } from 'lucide-react';
 const Header = () => {
   const navigate = useNavigate();
   const user = getCurrentUser();
-  const serial = localStorage.getItem('coke_device_serial') || 'SIM_SN_101';
+  const serial = localStorage.getItem('Your-ERP_device_serial') || 'SIM_SN_101';
 
   const handleLogout = () => {
     logoutOperator();
@@ -28,7 +28,7 @@ const Header = () => {
           width: '32px',
           height: '32px',
           borderRadius: '50%',
-          background: 'linear-gradient(135deg, var(--coke-red), #ff4d4d)',
+          background: 'linear-gradient(135deg, var(--Your-ERP-red), #ff4d4d)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
@@ -69,7 +69,7 @@ const Header = () => {
                 justifyContent: 'center',
                 transition: 'var(--transition-smooth)'
               }}
-              onMouseEnter={(e) => e.currentTarget.style.color = 'var(--coke-red)'}
+              onMouseEnter={(e) => e.currentTarget.style.color = 'var(--Your-ERP-red)'}
               onMouseLeave={(e) => e.currentTarget.style.color = 'var(--text-secondary)'}
             >
               <LogOut size={16} />
@@ -82,3 +82,4 @@ const Header = () => {
 };
 
 export default Header;
+

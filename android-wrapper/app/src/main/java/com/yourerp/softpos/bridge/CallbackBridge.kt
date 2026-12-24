@@ -1,4 +1,4 @@
-package com.coke.softpos.bridge
+﻿package com.yourerp.softpos.bridge
 
 import android.webkit.WebView
 
@@ -32,3 +32,4 @@ class CallbackBridge(private val webView: WebView) {
         }
     }
 }
+

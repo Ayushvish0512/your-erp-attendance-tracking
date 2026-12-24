@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+﻿import React, { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { isAuthenticated } from '../services/authService';
 
@@ -32,13 +32,13 @@ const Splash = () => {
         animation: 'successScale 1.2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
         marginBottom: '20px'
       }}>
-        {/* Large Coke bottle icon/design */}
+        {/* Large Your-ERP bottle icon/design */}
         <div style={{
           fontSize: '72px',
-          filter: 'drop-shadow(0 0 20px var(--coke-red-glow))',
+          filter: 'drop-shadow(0 0 20px var(--Your-ERP-red-glow))',
           marginBottom: '10px'
         }}>
-          🥤
+          ðŸ¥¤
         </div>
         <h1 style={{
           fontFamily: 'var(--font-display)',
@@ -55,7 +55,7 @@ const Splash = () => {
           fontSize: '14px',
           fontWeight: '600',
           letterSpacing: '0.2em',
-          color: 'var(--coke-red)',
+          color: 'var(--Your-ERP-red)',
           textTransform: 'uppercase',
           marginTop: '4px'
         }}>
@@ -82,7 +82,7 @@ const Splash = () => {
             position: 'absolute',
             height: '100%',
             width: '60%',
-            background: 'var(--coke-red)',
+            background: 'var(--Your-ERP-red)',
             borderRadius: '2px',
             left: '-60%',
             animation: 'spin 1.5s infinite linear' // Will slide across
@@ -107,3 +107,4 @@ const Splash = () => {
 };
 
 export default Splash;
+

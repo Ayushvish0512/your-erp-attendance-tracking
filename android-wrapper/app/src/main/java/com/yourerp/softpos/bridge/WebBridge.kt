@@ -1,9 +1,9 @@
-package com.coke.softpos.bridge
+﻿package com.yourerp.softpos.bridge
 
 import android.content.Context
 import android.webkit.JavascriptInterface
 import android.os.Build
-import com.coke.softpos.printer.PrinterManager
+import com.yourerp.softpos.printer.PrinterManager
 
 class WebBridge(
     private val context: Context,
@@ -37,3 +37,4 @@ class WebBridge(
         }
     }
 }
+

@@ -1,4 +1,4 @@
-import api from './api';
+﻿import api from './api';
 
 // Retrieve unique serial or fallback
 const getDeviceSerial = () => {
@@ -6,10 +6,10 @@ const getDeviceSerial = () => {
     return window.AndroidPOS.getDeviceSerial();
   }
   
-  let localSerial = localStorage.getItem('coke_device_serial');
+  let localSerial = localStorage.getItem('Your-ERP_device_serial');
   if (!localSerial) {
     localSerial = 'SIM_SN_' + Math.random().toString(36).substr(2, 9).toUpperCase();
-    localStorage.setItem('coke_device_serial', localSerial);
+    localStorage.setItem('Your-ERP_device_serial', localSerial);
   }
   return localSerial;
 };
@@ -37,3 +37,4 @@ export const getOrderDetails = async (orderId) => {
     throw new Error(errorMsg);
   }
 };
+

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Header from '../components/Header';
 import QuantityCard from '../components/QuantityCard';
@@ -15,7 +15,7 @@ const Order = () => {
   const [loading, setLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
   
-  const pricePerItem = 42.37; // Standard Coke can base price so subtotal + GST fits total targets nicely
+  const pricePerItem = 42.37; // Standard Your-ERP can base price so subtotal + GST fits total targets nicely
 
   const handleCheckout = async () => {
     setLoading(true);
@@ -108,3 +108,4 @@ const Order = () => {
 };
 
 export default Order;
+

@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends, HTTPException, status
+﻿from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 from app.db.database import get_db
 from app.models.user import User
@@ -14,11 +14,11 @@ def login(login_data: LoginRequest, db: Session = Depends(get_db)):
     username = login_data.username.lower()
     user = db.query(User).filter(User.username == username).first()
     
-    if not user and username in ["admin", "coke_op"]:
+    if not user and username in ["admin", "your_erp_op"]:
         user = User(
             id=str(uuid.uuid4()),
             username=username,
-            hashed_password=get_password_hash("coke123" if username == "coke_op" else "password123"),
+            hashed_password=get_password_hash("yourerp123" if username == "your_erp_op" else "password123"),
             role="operator",
             is_active=1
         )
@@ -40,3 +40,4 @@ def login(login_data: LoginRequest, db: Session = Depends(get_db)):
         "username": user.username,
         "role": user.role
     }
+

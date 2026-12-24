@@ -1,4 +1,4 @@
-# Coca-Cola SoftPOS API Documentation
+﻿# Coca-Cola SoftPOS API Documentation
 
 This document describes the endpoints exposed by the FastAPI backend server.
 
@@ -7,15 +7,15 @@ This document describes the endpoints exposed by the FastAPI backend server.
 ## 1. Authentication
 
 ### Sign In (Login)
-Exposes endpoint to authorize terminal operators. Will auto-seed operator `coke_op` / `coke123` if not existing in the DB.
+Exposes endpoint to authorize terminal operators. Will auto-seed operator `your_erp_op` / `yourerp123` if not existing in the DB.
 
 * **URL**: `/api/auth/login`
 * **Method**: `POST`
 * **Request Body**:
   ```json
   {
-    "username": "coke_op",
-    "password": "coke123"
+    "username": "your_erp_op",
+    "password": "yourerp123"
   }
   ```
 * **Success Response (Code 200)**:
@@ -23,7 +23,7 @@ Exposes endpoint to authorize terminal operators. Will auto-seed operator `coke_
   {
     "access_token": "eyJhbGciOi...",
     "token_type": "bearer",
-    "username": "coke_op",
+    "username": "your_erp_op",
     "role": "operator"
   }
   ```
@@ -45,7 +45,7 @@ Registers a transaction order on the POS.
     "device_id": "SIM_SN_823192"
   }
   ```
-  *(Note: Amount is specified in paise. e.g. 5000 = ₹50.00)*
+  *(Note: Amount is specified in paise. e.g. 5000 = â‚¹50.00)*
 * **Success Response (Code 200)**:
   ```json
   {
@@ -119,7 +119,7 @@ Fetches POS profiles and PhonePe keys.
     "device_name": "POS Terminal Wrapper",
     "status": "active",
     "config": {
-      "merchantId": "COKE_MERCHANT_POS",
+      "merchantId": "YOUR_ERP_MERCHANT_POS",
       "terminalId": "TERMINAL_01",
       "saltKey": "099eb0cd-02cf-4e2a-8aca-3e6c6aff0399",
       "saltIndex": "1",
@@ -175,3 +175,4 @@ Dev shortcut to manually force callback actions.
     "order_status": "completed"
   }
   ```
+

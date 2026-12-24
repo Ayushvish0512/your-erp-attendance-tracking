@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 
 const TotalCard = ({ quantity, pricePerItem = 100 }) => {
   const subtotal = quantity * pricePerItem;
@@ -15,12 +15,12 @@ const TotalCard = ({ quantity, pricePerItem = 100 }) => {
     }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '14px', color: 'var(--text-secondary)' }}>
         <span>Subtotal ({quantity} items)</span>
-        <span>₹{subtotal.toFixed(2)}</span>
+        <span>â‚¹{subtotal.toFixed(2)}</span>
       </div>
       
       <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '14px', color: 'var(--text-secondary)' }}>
         <span>GST (18%)</span>
-        <span>₹{tax.toFixed(2)}</span>
+        <span>â‚¹{tax.toFixed(2)}</span>
       </div>
 
       <div style={{
@@ -34,11 +34,11 @@ const TotalCard = ({ quantity, pricePerItem = 100 }) => {
         <span style={{ 
           fontSize: '24px', 
           fontWeight: '800', 
-          color: 'var(--coke-red)',
+          color: 'var(--Your-ERP-red)',
           fontFamily: 'var(--font-display)',
-          textShadow: '0 0 10px var(--coke-red-glow)'
+          textShadow: '0 0 10px var(--Your-ERP-red-glow)'
         }}>
-          ₹{total.toFixed(2)}
+          â‚¹{total.toFixed(2)}
         </span>
       </div>
     </div>
@@ -46,3 +46,4 @@ const TotalCard = ({ quantity, pricePerItem = 100 }) => {
 };
 
 export default TotalCard;
+

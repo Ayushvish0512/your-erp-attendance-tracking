@@ -1,4 +1,4 @@
-from fastapi import FastAPI
+﻿from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.db.database import Base, engine
 from app.api import auth, orders, payment, webhook
@@ -32,6 +32,7 @@ app.include_router(webhook.router, prefix="/api")
 def read_root():
     return {
         "status": "online",
-        "service": "Coke SoftPOS PoC Backend",
+        "service": "Your-ERP SoftPOS PoC Backend",
         "phonepe_configured": settings.PHONEPE_MERCHANT_ID
     }
+

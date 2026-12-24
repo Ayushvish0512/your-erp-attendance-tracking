@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+﻿import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Header from '../components/Header';
 import Button from '../components/Button';
@@ -17,7 +17,7 @@ const Dashboard = () => {
     // Quick device query to check connectivity
     const fetchConfig = async () => {
       try {
-        const serial = localStorage.getItem('coke_device_serial') || 'SIM_SN_101';
+        const serial = localStorage.getItem('Your-ERP_device_serial') || 'SIM_SN_101';
         const response = await api.get(`/device/config?serial=${serial}`);
         if (response.data) {
           setMetrics(prev => ({
@@ -48,7 +48,7 @@ const Dashboard = () => {
           <div style={{ position: 'relative', zIndex: 2 }}>
             <span style={{
               fontSize: '11px',
-              background: 'var(--coke-red)',
+              background: 'var(--Your-ERP-red)',
               color: '#fff',
               padding: '4px 8px',
               borderRadius: '20px',
@@ -62,7 +62,7 @@ const Dashboard = () => {
               <Sparkles size={10} /> POc MVP v1.0
             </span>
             <h2 style={{ fontSize: '22px', fontWeight: '800', color: '#fff', lineHeight: '1.2' }}>
-              Welcome back to Coke POS
+              Welcome back to Your-ERP POS
             </h2>
             <p style={{ fontSize: '13px', color: 'var(--text-secondary)', marginTop: '6px' }}>
               Ready to process high-speed merchant payments.
@@ -74,7 +74,7 @@ const Dashboard = () => {
             width: '120px',
             height: '120px',
             borderRadius: '50%',
-            background: 'var(--coke-red)',
+            background: 'var(--Your-ERP-red)',
             filter: 'blur(40px)',
             opacity: 0.3,
             right: '-20px',
@@ -94,7 +94,7 @@ const Dashboard = () => {
               color: '#fff', 
               marginTop: '6px',
               fontFamily: 'var(--font-display)' 
-            }}>₹0.00</p>
+            }}>â‚¹0.00</p>
           </div>
           
           <div className="glass-panel" style={{ padding: '16px' }}>
@@ -128,3 +128,4 @@ const Dashboard = () => {
 };
 
 export default Dashboard;
+
