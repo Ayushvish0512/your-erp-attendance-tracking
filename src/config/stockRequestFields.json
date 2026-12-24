@@ -1,0 +1,8 @@
+{
+
+  "co2": { "label": "CO2", "type": "number", "required": false },
+  "bibSyrup": { "label": "BIB Syrup", "type": "number", "required": false },
+
+  "remarks": { "label": "Remarks", "type": "text", "required": false }
+}
+
