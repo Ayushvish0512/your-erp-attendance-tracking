@@ -74,6 +74,16 @@ npm run dev
 3. Configure `MainActivity.kt` with your local development machine's IP (e.g., `http://192.168.1.XX:5173`).
 4. Click **Run** to install the APK.
 
+## Searchable Topics
+
+This repository is indexed for the following topics:
+
+- **Login tracking** – operator login audit with device ID, IP address, and location (`docs/LOGIN_TRACKING_GUIDE.md`)
+- **Job expectations** – roles and responsibilities for Your-ERP POS operators (`docs/JOB_EXPECTATIONS_POS_OPERATOR.md`)
+- **PhonePe POS machine** – integration guide for the PhonePe POS terminal (`docs/PHONEPE_POS_MACHINE_GUIDE.md`)
+- **Repository overview** – full project structure and features (`docs/REPOSITORY_OVERVIEW.md`)
+- **POS operator experience** – day-to-day workflow for cashiers and retailers using this softpos
+
 ## Tech Stack
 
 - **Frontend:** React 18, Vite, React Router
